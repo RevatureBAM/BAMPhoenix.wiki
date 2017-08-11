@@ -7,6 +7,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   * <a href="#users-all">Get All Users</a>  
   * <a href="#users-all-trainers">Get All Trainers</a> 
   * <a href="#users-all-associates">Get All Associates</a> 
+  * <a href="#users-by-batch">Get Associates By Batch ID</a>  
 * <a href="#batches">Batches</a>  
 * <a href="#calendar">Calendar</a>  
 ***
@@ -127,6 +128,54 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
         "phone": "8134530593",
         "phone2": "8134530593",
         "skype": null,
+        "pwd2": null
+    },
+    {...}
+]
+````
+
+<h2 id="users-by-batch">Get Associates By Batch ID</h2>  
+
+**GET**  **/rest/api/v1/Users/InBatch?batchId={id}** 
+* **Request Param:**  integer for batch id.  
+* Returns a JSON array of all users with a "role": 1 (associates) that belong to a given batch, along with their information.
+* **_SECURITY RISK_**: The list returned currently includes passwords.
+* _Sample call **GET** /rest/api/v1/Users/InBatch?batchId=5_
+````
+[
+    {
+        "userId": 1,
+        "fName": "Carlos",
+        "mName": "D",
+        "lName": "Rubiano",
+        "email": "cr@mail.com",
+        "pwd": "*****",
+        "role": 1,
+        "batch": {
+            "id": 5,
+            "name": "1705-java-batch",
+            "startDate": 1496134800000,
+            "endDate": 1502470800000,
+            "trainer": {...},
+            "type": {...}
+        },
+        "phone": "1234",
+        "phone2": null,
+        "skype": "live:1293192",
+        "pwd2": null
+    },
+    {
+        "userId": 4,
+        "fName": "Val",
+        "mName": null,
+        "lName": "Firpo",
+        "email": "test1@test.gov",
+        "pwd": "*****",
+        "role": 1,
+        "batch": {...},
+        "phone": "111-111-1111",
+        "phone2": null,
+        "skype": "valfirps",
         "pwd2": null
     },
     {...}
