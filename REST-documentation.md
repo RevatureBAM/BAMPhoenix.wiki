@@ -181,6 +181,15 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
     {...}
 ]
 ````
+
+<h2 id="users-no-batch">Get Associates not currently in a batch</h2>  
+
+**GET**  **/rest/api/v1/Users/NotInABatch** 
+* Returns a JSON array of all users with a "role": 1 (associates) that do not currently belong to a batch.
+* **_SECURITY RISK_**: The list returned currently includes passwords.
+````
+[]
+````
 *** 
 <h1 id="#batches">Batches</h1>  
   
