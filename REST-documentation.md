@@ -8,6 +8,11 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
   * <a href="#users-all-trainers">Get All Trainers</a> 
   * <a href="#users-all-associates">Get All Associates</a> 
   * <a href="#users-by-batch">Get Associates By Batch ID</a>  
+  * <a href="#users-drop">Drop Associate From Batch **DEPRECATED**</a>  
+  * <a href="#users-remove">Remove Associate From Batch</a>  
+  * <a href="#users-update">Update User</a>  
+  * <a href="#users-register">Register New User</a>  
+  * <a href="#users-add">Add User to Batch</a>  
 * <a href="#batches">Batches</a>  
 * <a href="#calendar">Calendar</a>
 * <a href="#curriculum">Curriculum</a>  
@@ -197,7 +202,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
 ]
 ````
 
-<h2 id="users-remove">Removes a User from their batch</h2>  
+<h2 id="users-remove">Remove a User From Their Current Batch</h2>  
 
 **POST**  **/rest/api/v1/Users/Remove** 
 * Request Params: _userId_, the id for the user you want to remove from a batch.  
