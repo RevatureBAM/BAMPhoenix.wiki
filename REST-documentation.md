@@ -1,7 +1,7 @@
 # BAMPhoenix REST api documentation  
   
 All REST endpoints will be prefixed with **/rest/api/v1/**_{endpoint}_  
-Current version of the api only supports **_GET_** and **_POST_** methods only  
+Current version of the api only supports **_GET_** and **_POST_** methods.
 ***
 * <a href="#users">Users</a>
   * <a href="#users-all">Get All Users</a>  
