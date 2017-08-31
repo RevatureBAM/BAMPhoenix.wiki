@@ -10,6 +10,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   * <a href="#users-by-batch">Get Associates By Batch ID</a>  
 * <a href="#batches">Batches</a>  
 * <a href="#calendar">Calendar</a>  
+* <a href="#curriculum">Curriculum</a>
 ***
 <h1 id="#users">Users</h1>  
 <h2 id="users-all">Get All Users</h2>  
@@ -202,4 +203,5 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 <h1 id="#curriculum">Curriculum</h1>  
   
   **/rest/api/v1/Curriculum/**_{endpoint}_  
+<h2 id="curriculum-all">Get All Curriculum</h2>  
 ***
