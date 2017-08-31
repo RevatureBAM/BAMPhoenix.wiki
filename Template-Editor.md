@@ -16,15 +16,16 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
 ## BAM RESTful API usage
+
 ### rest/api/v1/Curriculum/Schedule
 used to retrieve a specific curriculum version.
 **method:** GET
-**parameter:** _int_ curriculumId
+**parameter:** __int__ curriculumId
 
 ### rest/api/v1/Curriculum/MakeMaster
 Used to change a specific curriculum version to it's type's master version
 **method:** GET
-**parameter:** _int_ curriculumId
+**parameter:** __int__ curriculumId
 
 ### rest/api/v1/Curriculum/AddCurriculum
 Used to persist a curriculum version to the system
@@ -49,15 +50,15 @@ Used to get the array of topics which contain subtopics to populate the topic po
 Used to persist a subtopic to the system
 **method:** GET
 **parameters:** 
-   String subtopicName
-   int topicId
-   int typeId
+   __String__ subtopicName
+   __int__ topicId
+   __int__ typeId
 
 ### rest/api/v1/Topic/Add
 Used to persist a topic to the system
 **method:** POST
 **parameter:** 
-   String name
+   __String__ name
 
 ## Known Issues
 
