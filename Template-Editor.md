@@ -15,9 +15,4 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.filteredTopics** - variable shared by both the topic and subtopic search bars that is used to filter the topic pool
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
-## Templates
-All templates are contained within a single JSON object
-
-## Displayed Curriculum
-
-## Topic Pool
+## Issues
