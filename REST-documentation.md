@@ -13,6 +13,8 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 * <a href="#curriculum">Curriculum</a>  
   * <a href="#curriculum-all">Get All Curriculum</a>  
   * <a href="#curriculum-get">Get Curriculum By Id</a>  
+  * <a href="#curriculum-schedule">Get Curriculum Schedule By Id</a>  
+  * <a href="#curriculum-subtopics">Get All Subtopics</a>  
 ***
 <h1 id="#users">Users</h1>  
 <h2 id="users-all">Get All Users</h2>  
@@ -259,7 +261,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 **GET**  **rest/api/v1/Curriculum/GetCurriculum?curriculumId=**_{id}_    
 * Returns a JSON object of the selected curriculum.
 ***  
-<h2 id="#curriculum-schedule">Get Curriculum Schedule By Id</h2>  
+<h2 id="curriculum-schedule">Get Curriculum Schedule By Id</h2>  
   
 **GET**  **rest/api/v1/Curriculum/Schedule?curriculumId=**_{id}_    
 * Returns a JSON object of the schedule for a specific curriculum.  
@@ -302,5 +304,26 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 	},
 	{...}
 ]
+``` 
+***  
+<h2 id="curriculum-subtopics">Get All Subtopics</h2>  
+  
+**GET**  **rest/api/v1/Curriculum/TopicPool**    
+* Returns a JSON array of all the subtopics.  
 ```
-***
+[
+	{
+		"id":188,
+		"name":"C++",
+		"topic":{
+			"id":11,
+			"name":".Net"
+		},
+		"type":{
+			"id":1,
+			"name":"Lesson"
+		}
+	},
+	{...}
+]
+``` 
