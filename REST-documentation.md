@@ -183,31 +183,16 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 ]
 ````
 
-<h2 id="users-no-batch">Get Associates not currently in a batch</h2>  
+<h2 id="users-drop">Drop a User from their batch</h2>  
 
-**GET**  **/rest/api/v1/Users/NotInABatch** 
-* Returns a JSON array of all users with a "role": 1 (associates) that do not currently belong to a batch.
+**POST**  **/rest/api/v1/Users/Drop** 
+* Request Params: _userId_, the id for the user you want to remove from a batch.  
+* This does not remove the user from the database, it only removes the batch that they are currently associated with.  
+* This method also returns a JSON array of the batch from which the user was removed.
+* _Sample call **POST** /rest/api/v1/Users/Drop (request param **userId = 200**)_
 ````
 [
-    {
-        "userId": 10402,
-        "fName": "Patrick",
-        "mName": null,
-        "lName": "Walsh",
-        "email": "patrick.test@revature.com",
-        "pwd": "$2a$10$QNrl2mSgI3tFyE7xLmpNTeCEF3blvLpBVpEYqu5VlEpEEtVbceLTO",
-        "role": 1,
-        "batch": null,
-        "phone": "5551231234",
-        "phone2": null,
-        "skype": null,
-        "pwd2": null,
-        "assignForceID": null
-    },
-    {...},
-    {...},
-    {...},
-    {...}
+    Currently incomplete
 ]
 ````
 *** 
