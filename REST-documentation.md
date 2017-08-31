@@ -9,8 +9,10 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   * <a href="#users-all-associates">Get All Associates</a> 
   * <a href="#users-by-batch">Get Associates By Batch ID</a>  
 * <a href="#batches">Batches</a>  
-* <a href="#calendar">Calendar</a>  
-* <a href="#curriculum">Curriculum</a>
+* <a href="#calendar">Calendar</a>
+* <a href="#curriculum">Curriculum</a>  
+  * <a href="#curriculum-all">Get All Curriculum</a>  
+  * <a href="#curriculum-get">Get Curriculum By Id</a>  
 ***
 <h1 id="#users">Users</h1>  
 <h2 id="users-all">Get All Users</h2>  
@@ -251,3 +253,9 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 	}
 ]
 ```
+*** 
+<h2 id="#curriculum-get">Get Curriculum By Id</h2>  
+  
+**GET**  **rest/api/v1/Curriculum/GetCurriculum?curriculumId=**_{id}_    
+* Returns a JSON object of the selected curriculum.
+***
