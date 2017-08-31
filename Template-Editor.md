@@ -19,45 +19,45 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 
 ### rest/api/v1/Curriculum/Schedule
 used to retrieve a specific curriculum version.
-**method:** GET
-**parameter:** __int__ curriculumId
+* **method:** GET
+* **parameter:** __int__ curriculumId
 
 ### rest/api/v1/Curriculum/MakeMaster
 Used to change a specific curriculum version to it's type's master version
-**method:** GET
-**parameter:** __int__ curriculumId
+* **method:** GET
+* **parameter:** __int__ curriculumId
 
 ### rest/api/v1/Curriculum/AddCurriculum
 Used to persist a curriculum version to the system
-**method:** POST
-**headers:**
+* **method:** POST
+* **headers:**
    'Content-Type': 'application/json', 
    'Accept': 'application/json
-**parameter:** JSON curriculum {
+* **parameter:** JSON curriculum {
    meta: {}
    weeks []
 }
 
 ### rest/api/v1/Curriculum/All
 Used to retrieve the array of all all curriculum versions **with only its meta data, not weeks**
-**method:** GET
+* **method:** GET
 
 ### rest/api/v1/Curriculum/TopicPool
 Used to get the array of topics which contain subtopics to populate the topic pool
-**method:** GET
+* **method:** GET
 
 ### rest/api/v1/Subtopic/Add
 Used to persist a subtopic to the system
-**method:** GET
-**parameters:** 
+* **method:** GET
+* **parameters:** 
    __String__ subtopicName
    __int__ topicId
    __int__ typeId
 
 ### rest/api/v1/Topic/Add
 Used to persist a topic to the system
-**method:** POST
-**parameter:** 
+* **method:** POST
+* **parameter:** 
    __String__ name
 
 ## Known Issues
