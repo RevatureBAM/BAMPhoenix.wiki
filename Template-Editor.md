@@ -33,11 +33,14 @@ Used to persist a curriculum version to the system
 * **headers:**
    'Content-Type': 'application/json', 
    'Accept': 'application/json
-* **parameter:** JSON curriculum {
+* **parameter:** JSON 
+
+curriculum {
 
    meta: {},
 
    weeks []
+
 }
 
 ### rest/api/v1/Curriculum/All
