@@ -15,6 +15,26 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.filteredTopics** - variable shared by both the topic and subtopic search bars that is used to filter the topic pool
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
+template and displayedCurriculum object are formatted as follows:
+    {
+    type: type,
+    versions: [
+    {
+    meta:{
+    curriculumId: null,
+    curriculumModifier: null,
+    curriculumName: type,
+    curriculumNumberOfWeeks: 0,
+    curriculumVersion: 1,
+    curriculumCreator: SessionService.get("currentUser"),
+    curriculumdateCreated: $scope.getDate(), 
+    isMaster: 1
+    },
+    weeks:[]
+    }
+    ]
+    }
+
 ## BAM RESTful API usage
 
 ### rest/api/v1/Curriculum/Schedule
