@@ -258,4 +258,49 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   
 **GET**  **rest/api/v1/Curriculum/GetCurriculum?curriculumId=**_{id}_    
 * Returns a JSON object of the selected curriculum.
+***  
+<h2 id="#curriculum-schedule">Get Curriculum Schedule By Id</h2>  
+  
+**GET**  **rest/api/v1/Curriculum/Schedule?curriculumId=**_{id}_    
+* Returns a JSON object of the schedule for a specific curriculum.  
+* JSON object contains the subtopics for the schedule.
+```
+[	
+	{
+		"curriculumSubtopicId":22,
+		"curriculumSubtopicNameId":{
+			"id":29,
+			"name":"Read from console(Scanner)",
+			"topic":{
+			"id":1,
+			"name":"Java"
+		},
+		"type":{
+			"id":1,
+			"name":"Lesson"
+		}
+	},
+		"curriculumSubtopicWeek":1,
+		"curriculumSubtopicDay":2
+	},
+	{
+		"curriculumSubtopicId":23,
+		"curriculumSubtopicNameId":{
+			"id":38,
+			"name":"Thread- The thread model",
+			"topic":{
+				"id":1,
+				"name":"Java"
+			},
+		"type":{
+		"id":1,
+		"name":"Lesson"
+		}
+	},
+		"curriculumSubtopicWeek":1,
+		"curriculumSubtopicDay":2
+	},
+	{...}
+]
+```
 ***
