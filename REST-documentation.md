@@ -17,7 +17,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
   * <a href="#batches-all">All Batches</a>  
   * <a href="#batches-past">Past Batches</a>  
   * <a href="#batches-future">Future Batches</a>  
-  * <a href="#batches-in-progress">Batches In Progress (by trainer)</a>  
+  * <a href="#batches-in-progress">Batches In Progress (for a trainer)</a>  
   * <a href="#batches-all-in-progress">All Batches In Progress</a>  
   * <a href="#batches-by-id">Batch by Id</a>  
   * <a href="#batches-edit">Edit Batch</a>  
@@ -259,6 +259,66 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
 <h1 id="#batches">Batches</h1>  
   
   **/rest/api/v1/Batches/**_{endpoint}_  
+  
+<h2 id="batches-all">All Batches</h2>  
+
+**GET**  **/rest/api/v1/Batches/All**  
+* Returns JSON array of all batches 
+* _Sample call **GET** /rest/api/v1/Batches/All_
+````
+[
+    {
+        "id": 20252,
+        "name": "1611 Nov28 SDET",
+        "startDate": 1480309200000,
+        "endDate": 1486702800000,
+        "trainer": {
+            "userId": 11,
+            "fName": "Yuvi",
+            "mName": null,
+            "lName": "Damodaran",
+            "email": "esyuvi@revature.com",
+            "pwd": "********************",
+            "role": 2,
+            "batch": null,
+            "phone": "8675309",
+            "phone2": null,
+            "skype": "suv_skype",
+            "pwd2": null,
+            "assignForceID": 7
+        },
+        "type": {
+            "id": 3,
+            "name": "SDET",
+            "length": 10
+        }
+    },
+    {
+        "id": 20253,
+        "name": "1611 Nov14 Java",
+        "startDate": 1479099600000,
+        "endDate": 1486098000000,
+        "trainer": {...},
+        "type": {...}
+    },
+    {...}
+]
+````
+  
+<h2 id="batches-past">Past Batches</h2>  
+  
+<h2 id="batches-future">Future Batches</h2>  
+  
+<h2 id="batches-in-progress">Batches In Progress (for a trainer)</h2>  
+  
+<h2 id="batches-all-in-progress">All Batches In Progress</h2>  
+  
+<h2 id="batches-by-id">Batch by ID</h2>  
+  
+<h2 id="batches-edit">Edit Batch</h2>  
+  
+<h2 id="batches-batch-types">Batch Types</h2>  
+  
 *** 
 <h1 id="#calendar">Calendar</h1>  
   
