@@ -20,12 +20,12 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 ### rest/api/v1/Curriculum/Schedule
 used to retrieve a specific curriculum version.
 * **method:** GET
-* **parameter:** __int__ curriculumId
+* **parameter:** _int_ curriculumId
 
 ### rest/api/v1/Curriculum/MakeMaster
 Used to change a specific curriculum version to it's type's master version
 * **method:** GET
-* **parameter:** __int__ curriculumId
+* **parameter:** _int_ curriculumId
 
 ### rest/api/v1/Curriculum/AddCurriculum
 Used to persist a curriculum version to the system
@@ -50,15 +50,14 @@ Used to get the array of topics which contain subtopics to populate the topic po
 Used to persist a subtopic to the system
 * **method:** GET
 * **parameters:** 
-   __String__ subtopicName
-   __int__ topicId
-   __int__ typeId
+   * _String_ subtopicName
+   * _int_ topicId
+   * _int_ typeId
 
 ### rest/api/v1/Topic/Add
 Used to persist a topic to the system
 * **method:** POST
-* **parameter:** 
-   __String__ name
+* **parameter:** _String_ name
 
 ## Known Issues
 
