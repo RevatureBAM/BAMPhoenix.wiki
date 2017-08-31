@@ -183,20 +183,34 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 ]
 ````
 
-<h2 id="users-drop">Drop a User from their batch</h2>  
+<h2 id="users-drop">Drop a User from their batch **DEPRECATED**</h2>  
 
 **POST**  **/rest/api/v1/Users/Drop** 
 * Request Params: _userId_, the id for the user you want to remove from a batch.  
 * This does not remove the user from the database, it only removes the batch that they are currently associated with.  
 * This method also returns a JSON array of the batch from which the user was removed.
+* **DEPRECATED** This method no longer works since it changes user_role from 1 to 0.  This needs to be removed.
 * _Sample call **POST** /rest/api/v1/Users/Drop (request param **userId = 200**)_
 ````
 [
-    Currently incomplete
+    ...
 ]
 ````
 
-<h2 id="users-update">Update a users information basic information</h2>  
+<h2 id="users-remove">Removes a User from their batch</h2>  
+
+**POST**  **/rest/api/v1/Users/Remove** 
+* Request Params: _userId_, the id for the user you want to remove from a batch.  
+* This does not remove the user from the database, it only removes the batch that they are currently associated with.  
+* This method also returns a JSON array of the batch from which the user was removed.
+* _Sample call **POST** /rest/api/v1/Users/Remove (request param **userId = 200**)_
+````
+[
+    ...
+]
+````
+
+<h2 id="users-update">Update a User's Basic Information</h2>  
 
 **POST**  **/rest/api/v1/Users/Update** 
 * Request Body: a user JSON object with changes to information (must not have different email)
@@ -205,7 +219,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 * _Sample call **POST** /rest/api/v1/Users/Update (request body **Some User**)_  
 
 
-<h2 id="users-register">Update a users information basic information</h2>  
+<h2 id="users-register">Register a New User</h2>  
 
 **POST**  **/rest/api/v1/Users/Register** 
 * Request Body: a user JSON object with new email address
@@ -214,6 +228,20 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 * Nothing is returned from this method.
 * _Sample call **POST** /rest/api/v1/Users/Register (request body **A User with new/unique email**)_  
 
+
+
+<h2 id="users-add">Add User to a Batch</h2>  
+
+**POST**  **/rest/api/v1/Users/Add** 
+* Request Parameters: a _USERID_ and a _BATCHID_
+* This adds the user (with given userid) to the batch (with given batchid).
+* This method returns all users not in a batch after performing the changes.
+* _Sample call **POST** /rest/api/v1/Users/Add (request body **userid=1** and **batchid=2**)_  
+````
+[
+    Currently incomplete
+]
+````
 *** 
 <h1 id="#batches">Batches</h1>  
   
