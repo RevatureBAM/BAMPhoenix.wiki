@@ -1,4 +1,5 @@
-#Overview
+#Overview   
+
     The dashboard is a newly implemented feature in the BAM application. The idea behind the dashboard is the user, upon login, will have a modularized view of what is happening in the their current batch or batches. In addition to providing the user with the name of his or her current batch and the start and end date, the dashboard also displays the duration of the current batch in many different ways, such as progression bars and the list of missed subtopics. 
 #Dashboard per Role
      The view of the dashboard will be slightly unique for each user based on his or her role. If the user is a trainer, the dashboard will additionally show a list of missed subtopics, as well as the list of associates in his or her's current batch. If the user was signed as an associate, he or she would see the trainer in the current batch as opposed to seeing the associates in the batch. 
