@@ -10,6 +10,6 @@ By making a single call to the API's /batch endpoint, all batches were returned 
 https://drive.google.com/open?id=0B4saYsTJ2U_3M1JKSFJPNnpPMHM
 
 ### AssignForce API Address:
-http://assignforce.revaturelabs.com/api/v2/(batch/trainer/curriculum/etc.)
+http://assignforce.revaturelabs.com/api/v2/batch
 
 
