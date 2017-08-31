@@ -205,28 +205,30 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   **/rest/api/v1/Curriculum/**_{endpoint}_  
 <h2 id="curriculum-all">Get All Curriculum</h2>  
 ````
-[{
-"curriculumName":"Java",
-"curriculumVersion":5,
-"curriculumCreator":{
-"userId":11250,
-"fName":"Fred",
-"mName":null,
-"lName":"Belotte",
-"email":"fred@revature.com",
-"pwd":"",
-"role":2,
-"batch":null,
-"phone":"8675309",
-"phone2":null,
-"skype":"fred_skype",
-"pwd2":null,
-"assignForceID":2
-},
-"curriculumModifier":null,
-"curriculumdateCreated":"08/30/2017",
-"curriculumNumberOfWeeks":5,
-"isMaster":0,
-"curriculumId":22
-}]
+[
+    {
+        "curriculumName":"Java",
+        "curriculumVersion":5,
+        "curriculumCreator":{
+            "userId":11250,
+            "fName":"Fred",
+            "mName":null,
+            "lName":"Belotte",
+            "email":"fred@revature.com",
+            "pwd":"",
+            "role":2,
+            "batch":null,
+            "phone":"8675309",
+            "phone2":null,
+            "skype":"fred_skype",
+            "pwd2":null,
+            "assignForceID":2
+        },
+    "curriculumModifier":null,
+    "curriculumdateCreated":"08/30/2017",
+    "curriculumNumberOfWeeks":5,
+    "isMaster":0,
+    "curriculumId":22
+    }
+]
 ````
