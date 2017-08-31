@@ -221,7 +221,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   
   **/rest/api/v1/Curriculum/**_{endpoint}_  
 *** 
-<h2 id="#curriculum-all">Get All Curriculum</h2>  
+<h2 id="curriculum-all">Get All Curriculum</h2>  
   
 **GET**  **rest/api/v1/Curriculum/All**  
 * Returns a JSON array of all the curriculums.
@@ -254,7 +254,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 ]
 ```
 *** 
-<h2 id="#curriculum-get">Get Curriculum By Id</h2>  
+<h2 id="curriculum-get">Get Curriculum By Id</h2>  
   
 **GET**  **rest/api/v1/Curriculum/GetCurriculum?curriculumId=**_{id}_    
 * Returns a JSON object of the selected curriculum.
