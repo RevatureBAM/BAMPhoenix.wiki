@@ -16,6 +16,7 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
 The curricula object contains an array of objects of this format
+<p>
 {
     type: type,
     versions: [
@@ -34,8 +35,9 @@ The curricula object contains an array of objects of this format
         }
     ]
 }
-
+</p>
 both template and displayedCurriculum hold objects formatted as objects of the type found in the about versions array:
+<p>
 {
     meta:{
         curriculumId: _int_,
@@ -49,7 +51,7 @@ both template and displayedCurriculum hold objects formatted as objects of the t
         },
     weeks:[]
 }
-
+</p>
 
 ## BAM RESTful API usage
 
