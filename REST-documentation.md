@@ -202,7 +202,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 * Request Body: a user JSON object with changes to information (must not have different email)
 * This method finds the user by his/her email and updates the information of that user. 
 * Nothing is returned from this method.
-* _Sample call **POST** /rest/api/v1/Users/Update (request param **Some User JSON object**)_  
+* _Sample call **POST** /rest/api/v1/Users/Update (request body **Some User**)_  
 
 
 <h2 id="users-register">Update a users information basic information</h2>  
@@ -212,7 +212,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 * This creates a new user in the database with a role of 1 (associate role)
 * This method will throw an exception "Email exists in database" if the email already belongs to a user.
 * Nothing is returned from this method.
-* _Sample call **POST** /rest/api/v1/Users/Register (request param **A User JSON object with new email**)_  
+* _Sample call **POST** /rest/api/v1/Users/Register (request body **A User with new/unique email**)_  
 
 *** 
 <h1 id="#batches">Batches</h1>  
