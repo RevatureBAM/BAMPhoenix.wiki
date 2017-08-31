@@ -305,19 +305,21 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
     {...}
 ]
 ````
-  
+
 <h2 id="batches-past">Past Batches</h2>  
+
 **GET**  **/rest/api/v1/Batches/Past**  
-* Returns JSON array of batches with end dates that have passed.
-* _Sample call **GET** /rest/api/v1/Batches/Past_  
+ * Returns JSON array of batches with end dates that have passed.
+ * _Sample call **GET** /rest/api/v1/Batches/Past_  
   
 ````
 [
   {same as previous example except only batches with end dates that are in the past}
 ]
 ````
-  
+
 <h2 id="batches-future">Future Batches</h2>  
+
 **GET**  **/rest/api/v1/Batches/Future**  
 * Returns JSON array of batches that have not started yet.
 * _Sample call **GET** /rest/api/v1/Batches/Future_  
@@ -327,8 +329,9 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
   {same as previous example except only batches with start dates that are in the future}
 ]
 ````
-  
-<h2 id="batches-in-progress">Single Batch In Progress (for a trainer)</h2>  
+
+<h2 id="batches-in-progress">Single Batch In Progress (for a trainer)</h2>   
+
 **GET**  **/rest/api/v1/Batches/InProgress**  
 * Request Params: _email_
 * Returns a single JSON batch object for a given trainer.
@@ -361,8 +364,9 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
         "length": 10
     }
 ````
-  
+
 <h2 id="batches-all-in-progress">All Batches In Progress</h2>  
+
 **GET**  **/rest/api/v1/Batches/AllInProgress**  
 * Returns JSON array of batches that are currently in progress for a given trainer.
 * _Sample call **GET** /rest/api/v1/Batches/AllInProgress?email=rl@revature.com_  
