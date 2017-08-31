@@ -39,6 +39,7 @@ On the right side of the Calendar, is a search bar, which can be used to jump to
 
 ***
 <h1>Add Subtopics</h1>
+The Add Subtopic feature is a newly implemented feature in BAM. With this feature, the trainer could add a subtopic to a particular date on the calendar and persist that change to the database. When the subtopic is added to the calendar, there will be a message that confirms that subtopic has been added to the calendar. 
 
 
 ***
@@ -50,6 +51,7 @@ On the right side of the Calendar, is a search bar, which can be used to jump to
 * Preventing the trainer from moving subtopics to weekends or outside the batch period.
 * Giving the trainer an option to remove subtopics from the calendar, useful for when planning out the batch.
 * Fix the time zone problems with Subtopics. A subtopic can occasionally display the wrong day, even though it is properly persisted in the database. (This may be due to the inconsistencies between time of the client, server, and database.)
+* Due to the implementation of the Add Subtopic feature, there appears to be duplicate subtopics like in the dropdown menu. This is occurring due to the fact that the topics and subtopics are being pulled from the batch. So if a subtopic is scheduled on to different days on the calendar, that same subtopic will appear in the drop-down as many times as it appears on the calendar.
 
 ***
 <h1>References</h1>
