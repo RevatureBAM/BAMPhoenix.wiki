@@ -15,7 +15,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 <h1 id="#users">Users</h1>  
 <h2 id="users-all">Get All Users</h2>  
   
- **GET** **/rest/api/v1/Users/**  
+ **GET** **/rest/api/v1/Users/All**  
 * Returns a JSON array of all users along with information about each user.
 * **_SECURITY RISK_**: The list returned currently includes passwords.  
   
