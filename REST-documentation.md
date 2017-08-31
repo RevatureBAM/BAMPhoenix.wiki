@@ -17,7 +17,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
   * <a href="#batches-all">All Batches</a>  
   * <a href="#batches-past">Past Batches</a>  
   * <a href="#batches-future">Future Batches</a>  
-  * <a href="#batches-in-progress">Batches In Progress (for a trainer)</a>  
+  * <a href="#batches-in-progress">Single Batch In Progress (for a trainer)</a>  
   * <a href="#batches-all-in-progress">All Batches In Progress</a>  
   * <a href="#batches-by-id">Batch by Id</a>  
   * <a href="#batches-edit">Edit Batch</a>  
@@ -264,7 +264,8 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
 
 **GET**  **/rest/api/v1/Batches/All**  
 * Returns JSON array of all batches 
-* _Sample call **GET** /rest/api/v1/Batches/All_
+* _Sample call **GET** /rest/api/v1/Batches/All_  
+
 ````
 [
     {
@@ -306,12 +307,96 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
 ````
   
 <h2 id="batches-past">Past Batches</h2>  
+**GET**  **/rest/api/v1/Batches/Past**  
+* Returns JSON array of batches with end dates that have passed.
+* _Sample call **GET** /rest/api/v1/Batches/Past_  
+  
+````
+[
+  {same as previous example except only batches with end dates that are in the past}
+]
+````
   
 <h2 id="batches-future">Future Batches</h2>  
+**GET**  **/rest/api/v1/Batches/Future**  
+* Returns JSON array of batches that have not started yet.
+* _Sample call **GET** /rest/api/v1/Batches/Future_  
   
-<h2 id="batches-in-progress">Batches In Progress (for a trainer)</h2>  
+````
+[
+  {same as previous example except only batches with start dates that are in the future}
+]
+````
+  
+<h2 id="batches-in-progress">Single Batch In Progress (for a trainer)</h2>  
+**GET**  **/rest/api/v1/Batches/InProgress**  
+* Request Params: _email_
+* Returns a single JSON batch object for a given trainer.
+* _Sample call **GET** /rest/api/v1/Batches/InProgress?email=rl@revature.com_  
+  
+````
+{
+    "id": 5,
+    "name": "1705-java-batch",
+    "startDate": 1493769600000,
+    "endDate": 1505433600000,
+    "trainer": {
+        "userId": 3,
+        "fName": "Ryan",
+        "mName": "R",
+        "lName": "Lessley",
+        "email": "rl@revature.com",
+        "pwd": "*****************************",
+        "role": 2,
+        "batch": null,
+        "phone": "1234567890",
+        "phone2": "8675309",
+        "skype": "rl@revature.com",
+        "pwd2": null,
+        "assignForceID": 9
+    },
+    "type": {
+        "id": 1,
+        "name": "Java",
+        "length": 10
+    }
+````
   
 <h2 id="batches-all-in-progress">All Batches In Progress</h2>  
+**GET**  **/rest/api/v1/Batches/AllInProgress**  
+* Returns JSON array of batches that are currently in progress for a given trainer.
+* _Sample call **GET** /rest/api/v1/Batches/AllInProgress?email=rl@revature.com_  
+  
+````  
+  
+[
+    "id": 5,
+    "name": "1705-java-batch",
+    "startDate": 1493769600000,
+    "endDate": 1505433600000,
+    "trainer": {
+        "userId": 3,
+        "fName": "Ryan",
+        "mName": "R",
+        "lName": "Lessley",
+        "email": "rl@revature.com",
+        "pwd": "*****************************",
+        "role": 2,
+        "batch": null,
+        "phone": "1234567890",
+        "phone2": "8675309",
+        "skype": "rl@revature.com",
+        "pwd2": null,
+        "assignForceID": 9
+    },
+    "type": {
+        "id": 1,
+        "name": "Java",
+        "length": 10
+    },
+    {...}
+]
+````
   
 <h2 id="batches-by-id">Batch by ID</h2>  
   
