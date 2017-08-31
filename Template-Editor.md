@@ -15,4 +15,24 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.filteredTopics** - variable shared by both the topic and subtopic search bars that is used to filter the topic pool
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
-## Issues
+## Known Issues
+
+### New Curriculum Type not displaying after adding an new version to an existing template type
+
+After adding a new curriculum version and saving it, if you try to add a new curriculum type, after submitting the model it will not show it in the displayed curriculum view. This is likely due to the $scope.displayedCurriculum or $template objects being set to null, and then the modal submission trying to access and save values to subobjects within one of those objects (eg $scope.displayedCurriculum.meta.curriculumName = "foo"; not being able to find the meta object because it was cleared in a previous method somewhere (likely when clearing the object after saving a new version of an existing curriculum))
+
+### Styling
+
+Height is hard coded to a pixel value in order to allow for individual scroll bars on each column. However, this causes a obvious scaling problem.
+
+### Week topic progress bar
+
+Default "no topics" red bar does not turn red when adding a new week, only once it is updated in another way (e.g. adding a subtopic to the week or moving a subtopic around within it)
+
+### Download button
+
+the object used to download the curriculum as a csv is only updated when an existing version is loaded, not when in is created or a new type is created. This can likely be fixed by adding the appropriate function call to those areas or adding an event listener. also The button is only displayed similarly, when a version is loaded.
+
+### Topic pool persistence
+
+There is a problem when trying to add new topics or subtopics to the topic pool. The data appears to be persisting, however it is either added to the database incorrectly or there is a problem with how it's being formatted on the front end. This may be database sequence related, as topic and subtopic population rely directly on the primary keys being contiguous. In the past when we encountered this bug, regenerating the curriculum related sequences at the correct start indices solved this issue, however this appears to have stopped fixing this issue.
