@@ -16,39 +16,39 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
 The curricula object contains an array of objects of this format
-    {
-        type: type,
-        versions: [
-            {
-                meta:{
-                    curriculumId: null,
-                    curriculumModifier: null,
-                    curriculumName: type,
-                    curriculumNumberOfWeeks: 0,
-                    curriculumVersion: 1,
-                    curriculumCreator: SessionService.get("currentUser"),
-                    curriculumdateCreated: $scope.getDate(), 
-                    isMaster: 1
-                },
-                weeks:[]
-            }
-        ]
-    }
+{
+    type: type,
+    versions: [
+        {
+            meta:{
+                curriculumId: _int_
+                curriculumModifier: _null_,
+                curriculumName: _string_,
+                curriculumNumberOfWeeks: _int_,
+                curriculumVersion: _int_,
+                curriculumCreator: SessionService.get("currentUser"),
+                curriculumdateCreated: _String_ (mm/dd/yy - $scope.getDate()), 
+                isMaster: _int_ (0 or 1)
+            },
+            weeks:[]
+        }
+    ]
+}
 
 both template and displayedCurriculum hold objects formatted as objects of the type found in the about versions array:
-    {
-        meta:{
-            curriculumId: null,
-            curriculumModifier: null,
-            curriculumName: type,
-            curriculumNumberOfWeeks: 0,
-            curriculumVersion: 1,
-            curriculumCreator: SessionService.get("currentUser"),
-            curriculumdateCreated: $scope.getDate(), 
-            isMaster: 1
-            },
-        weeks:[]
-    }
+{
+    meta:{
+        curriculumId: _int_,
+        curriculumModifier: _null_,
+        curriculumName: _string_,
+        curriculumNumberOfWeeks: _int_,
+        curriculumVersion: _int_,
+        curriculumCreator: SessionService.get("currentUser"),
+        curriculumdateCreated: _String_ (mm/dd/yy - $scope.getDate()), 
+        isMaster: _int_ (0 or 1)
+        },
+    weeks:[]
+}
 
 
 ## BAM RESTful API usage
