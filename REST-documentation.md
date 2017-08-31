@@ -184,7 +184,27 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 **GET**  **/rest/api/v1/Users/NotInABatch** 
 * Returns a JSON array of all users with a "role": 1 (associates) that do not currently belong to a batch.
 ````
-[]
+[
+    {
+        "userId": 10402,
+        "fName": "Patrick",
+        "mName": null,
+        "lName": "Walsh",
+        "email": "patrick.test@revature.com",
+        "pwd": "$2a$10$QNrl2mSgI3tFyE7xLmpNTeCEF3blvLpBVpEYqu5VlEpEEtVbceLTO",
+        "role": 1,
+        "batch": null,
+        "phone": "5551231234",
+        "phone2": null,
+        "skype": null,
+        "pwd2": null,
+        "assignForceID": null
+    },
+    {...},
+    {...},
+    {...},
+    {...}
+]
 ````
 *** 
 <h1 id="#batches">Batches</h1>  
