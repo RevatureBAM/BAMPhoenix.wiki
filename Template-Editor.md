@@ -22,14 +22,14 @@ The curricula object contains an array of objects of this format
     versions: [
         {
             meta:{
-                curriculumId: _int_
-                curriculumModifier: _null_,
-                curriculumName: _string_,
-                curriculumNumberOfWeeks: _int_,
-                curriculumVersion: _int_,
+                curriculumId: int
+                curriculumModifier: null,
+                curriculumName: string,
+                curriculumNumberOfWeeks: int,
+                curriculumVersion: int,
                 curriculumCreator: SessionService.get("currentUser"),
-                curriculumdateCreated: _String_ (mm/dd/yy - $scope.getDate()), 
-                isMaster: _int_ (0 or 1)
+                curriculumdateCreated: String (mm/dd/yy - $scope.getDate()), 
+                isMaster: int (0 or 1)
             },
             weeks:[]
         }
@@ -40,14 +40,14 @@ both template and displayedCurriculum hold objects formatted as objects of the t
 ````
 {
     meta:{
-        curriculumId: _int_,
-        curriculumModifier: _null_,
-        curriculumName: _string_,
-        curriculumNumberOfWeeks: _int_,
-        curriculumVersion: _int_,
+        curriculumId: int,
+        curriculumModifier: null,
+        curriculumName: string,
+        curriculumNumberOfWeeks: int,
+        curriculumVersion: int,
         curriculumCreator: SessionService.get("currentUser"),
-        curriculumdateCreated: _String_ (mm/dd/yy - $scope.getDate()), 
-        isMaster: _int_ (0 or 1)
+        curriculumdateCreated: String (mm/dd/yy - $scope.getDate()), 
+        isMaster: int (0 or 1)
         },
     weeks:[]
 }
