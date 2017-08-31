@@ -15,7 +15,7 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.filteredTopics** - variable shared by both the topic and subtopic search bars that is used to filter the topic pool
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
-The curricula object contains an array of objects of this format
+### The curricula object contains an array of objects of this format
 ````
 {
     type: type,
@@ -36,7 +36,7 @@ The curricula object contains an array of objects of this format
     ]
 }
 ````
-both template and displayedCurriculum hold objects formatted as objects of the type found in the about versions array:
+### both template and displayedCurriculum hold objects formatted as objects of the type found in the about versions array:
 ````
 {
     meta:{
