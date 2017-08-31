@@ -222,7 +222,7 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 <h1 id="#curriculum">Curriculum</h1>  
   
   **/rest/api/v1/Curriculum/**_{endpoint}_  
-*** 
+
 <h2 id="curriculum-all">Get All Curriculum</h2>  
   
 **GET**  **rest/api/v1/Curriculum/All**  
