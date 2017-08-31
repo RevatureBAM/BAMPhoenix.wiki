@@ -194,19 +194,40 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 <h1 id="#calendar">Calendar</h1>  
   
   **/rest/api/v1/Calendar/**_{endpoint}_  
-***
+*** 
 <h1 id="#curriculum">Curriculum</h1>  
   
   **/rest/api/v1/Curriculum/**_{endpoint}_  
-<h2 id="curriculum-all">Get All Curriculum</h2>  
-
-<h2 id="curriculum-get">Get Curriculum By Id</h2>
-
-<h2 id="curriculum-get">Get Curriculum By Id</h2>
-
-<h2 id="curriculum-schedule">Get Curriculum Schedule By Id</h2>
-
-<h2 id="curriculum-topic">Get Topic Pool</h2>
-
-<h2 id="curriculum-subtopic">Get Subtopic Pool</h2>
-
+*** 
+<h2 id="#curriculum-all">Get All Curriculum</h2>  
+  
+**GET**  **rest/api/v1/Curriculum/All**  
+* Returns a JSON array of all the curriculums.
+```
+[
+	{
+		"curriculumName":"Java",
+		"curriculumVersion":5,
+		"curriculumCreator":{
+			"userId":11250,
+			"fName":"Fred",
+			"mName":null,
+			"lName":"Belotte",
+			"email":"fred@revature.com",
+			"pwd":"",
+			"role":2,
+			"batch":null,
+			"phone":"8675309",
+			"phone2":null,
+			"skype":"fred_skype",
+			"pwd2":null,
+			"assignForceID":2
+		},
+		"curriculumModifier":null,
+		"curriculumdateCreated":"08/30/2017",
+		"curriculumNumberOfWeeks":5,
+		"isMaster":0,
+		"curriculumId":22
+	}
+]
+```
