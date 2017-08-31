@@ -1,4 +1,0 @@
-Spring Security currently is not protecting the rest endpoints of the application which needs to be fixed before this application can go live. 
-There is a Role Bean in the application that is supposed to be used for getting a user's role for Spring Security. 
-After you get the Role it needs to be passed into BamUserDetailsService inside the Granted Authority method and then the code can be commented. 
-The only problem is that you can filter the endpoints but once you login to the application you get a JSESSIONID that currently isn't being deleted on logout so once you login and out it no longer filters the rest endpoints such as /rest/api/v1/Curriculum/All.
