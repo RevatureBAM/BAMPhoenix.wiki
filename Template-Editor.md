@@ -15,6 +15,50 @@ The front end of this feature is created using AngularJS, Javascript, HTML 5, CS
 * **$scope.filteredTopics** - variable shared by both the topic and subtopic search bars that is used to filter the topic pool
 * **$scope.isEditable** - boolean used to flag whether or not the template currently loaded in the displayed curriculum is editable. Will be checked in the html to conditionally disable certain buttons and drag and drop.
 
+## BAM RESTful API usage
+### rest/api/v1/Curriculum/Schedule
+used to retrieve a specific curriculum version.
+**method:** GET
+**parameter:** _int_ curriculumId
+
+### rest/api/v1/Curriculum/MakeMaster
+Used to change a specific curriculum version to it's type's master version
+**method:** GET
+**parameter:** _int_ curriculumId
+
+### rest/api/v1/Curriculum/AddCurriculum
+Used to persist a curriculum version to the system
+**method:** POST
+**headers:**
+   'Content-Type': 'application/json', 
+   'Accept': 'application/json
+**parameter:** JSON curriculum {
+   meta: {}
+   weeks []
+}
+
+### rest/api/v1/Curriculum/All
+Used to retrieve the array of all all curriculum versions **with only its meta data, not weeks**
+**method:** GET
+
+### rest/api/v1/Curriculum/TopicPool
+Used to get the array of topics which contain subtopics to populate the topic pool
+**method:** GET
+
+### rest/api/v1/Subtopic/Add
+Used to persist a subtopic to the system
+**method:** GET
+**parameters:** 
+   String subtopicName
+   int topicId
+   int typeId
+
+### rest/api/v1/Topic/Add
+Used to persist a topic to the system
+**method:** POST
+**parameter:** 
+   String name
+
 ## Known Issues
 
 ### New Curriculum Type not displaying after adding an new version to an existing template type
