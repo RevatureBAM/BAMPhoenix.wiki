@@ -17,7 +17,6 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
   
  **GET** **/rest/api/v1/Users/All**  
 * Returns a JSON array of all users along with information about each user.
-* **_SECURITY RISK_**: The list returned currently includes passwords.  
   
 ````
 [
@@ -55,7 +54,6 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 
 **GET**  **/rest/api/v1/Users/AllTrainers**
 * Returns a JSON array of all users with a "role": 2 (trainers), along with their information.
-* **_SECURITY RISK_**: The list returned currently includes passwords. 
 ````
 [
     {
@@ -93,7 +91,6 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 
 **GET**  **/rest/api/v1/Users/AllAssociates** 
 * Returns a JSON array of all users with a "role": 1 (associates), along with their information.
-* **_SECURITY RISK_**: The list returned currently includes passwords. 
 ````
 [
     {
@@ -140,7 +137,6 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 **GET**  **/rest/api/v1/Users/InBatch?batchId={id}** 
 * **Request Param:**  integer for batch id.  
 * Returns a JSON array of all users with a "role": 1 (associates) that belong to a given batch, along with their information.
-* **_SECURITY RISK_**: The list returned currently includes passwords.
 * _Sample call **GET** /rest/api/v1/Users/InBatch?batchId=5_
 ````
 [
@@ -187,7 +183,6 @@ Current version of the api only supports **_GET_** and **_POST_** methods only
 
 **GET**  **/rest/api/v1/Users/NotInABatch** 
 * Returns a JSON array of all users with a "role": 1 (associates) that do not currently belong to a batch.
-* **_SECURITY RISK_**: The list returned currently includes passwords.
 ````
 []
 ````
