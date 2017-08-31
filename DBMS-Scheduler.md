@@ -1,5 +1,5 @@
 # DBMS Scheduler  
- * This scheduler runs in the Oracle DB daily to mark subtopics as missed if it is in the pass, or mark subtopics as planned in the future if they are missed.  
+ * This scheduler runs in the Oracle DB daily to mark subtopics as missed if it is in the past, or mark subtopics as planned in the future if they are missed.  
  * The stored procedure ` missed_subtopics ` handles this logic.  
 ```
 CREATE OR REPLACE PROCEDURE missed_subtopics
