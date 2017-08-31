@@ -34,7 +34,8 @@ Used to persist a curriculum version to the system
    'Content-Type': 'application/json', 
    'Accept': 'application/json
 * **parameter:** JSON curriculum {
-   meta: {}
+   meta: {},
+
    weeks []
 }
 
