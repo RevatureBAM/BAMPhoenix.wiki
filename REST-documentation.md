@@ -14,6 +14,14 @@ Current version of the api only supports **_GET_** and **_POST_** methods.
   * <a href="#users-register">Register New User</a>  
   * <a href="#users-add">Add User to Batch</a>  
 * <a href="#batches">Batches</a>  
+  * <a href="#batches-all">All Batches</a>  
+  * <a href="#batches-past">Past Batches</a>  
+  * <a href="#batches-future">Future Batches</a>  
+  * <a href="#batches-in-progress">Batches In Progress (by trainer)</a>  
+  * <a href="#batches-all-in-progress">All Batches In Progress</a>  
+  * <a href="#batches-by-id">Batch by Id</a>  
+  * <a href="#batches-edit">Edit Batch</a>  
+  * <a href="#batches-batch-types">All Batch Types</a>  
 * <a href="#calendar">Calendar</a>
 * <a href="#curriculum">Curriculum</a>  
   * <a href="#curriculum-all">Get All Curriculum</a>  
